@@ -262,6 +262,8 @@ export const treatments: Treatment[] = [
   make({
     slug: "laser-toning",
     name: "Laser Toning",
+    seoName: "Laser Toning for Pigmentation",
+    aka: ["laser pigmentation treatment"],
     category: "laser",
     concerns: ["pigmentation", "dullness"],
     module: "pigment",
@@ -305,7 +307,7 @@ export const treatments: Treatment[] = [
     slug: "photofacial",
     name: "Photofacial (IPL)",
     seoName: "IPL Photofacial",
-    aka: ["IPL photofacial", "intense pulsed light"],
+    aka: ["IPL photofacial", "intense pulsed light", "IPL skin rejuvenation"],
     category: "laser",
     concerns: ["pigmentation", "dullness"],
     module: "pigment",
@@ -489,7 +491,8 @@ export const treatments: Treatment[] = [
   make({
     slug: "anti-wrinkle-injections",
     name: "Anti-Wrinkle Injections (Botulinum Toxin)",
-    aka: ["botulinum toxin injections", "wrinkle relaxing injections"],
+    seoName: "Botox & Anti-Wrinkle Injections",
+    aka: ["Botox", "botulinum toxin injections", "wrinkle relaxing injections"],
     category: "injectables",
     concerns: ["lines"],
     module: "collagen",
@@ -689,7 +692,8 @@ export const treatments: Treatment[] = [
   make({
     slug: "skin-boosters",
     name: "Skin Boosters",
-    aka: ["injectable skin hydration"],
+    seoName: "Skin Booster Treatment",
+    aka: ["skin booster injections", "injectable skin hydration"],
     category: "injectables",
     concerns: ["dullness", "texture"],
     module: "skin",
@@ -793,7 +797,8 @@ export const treatments: Treatment[] = [
   make({
     slug: "hydrafacial",
     name: "Hydra Facial & Advanced Hydra Facial",
-    aka: ["hydra facial", "hydradermabrasion facial"],
+    seoName: "HydraFacial",
+    aka: ["hydra facial", "HydraFacial", "hydradermabrasion facial"],
     category: "skin",
     concerns: ["dullness", "texture", "acne"],
     module: "skin",
@@ -879,6 +884,7 @@ export const treatments: Treatment[] = [
   make({
     slug: "prp-facial",
     name: "PRP Facial",
+    aka: ["PRP skin treatment", "platelet-rich plasma facial"],
     category: "skin",
     concerns: ["texture", "dullness"],
     module: "collagen",
@@ -902,7 +908,7 @@ export const treatments: Treatment[] = [
   make({
     slug: "cosmelan-peel",
     name: "Cosmelan® Depigmentation Peel",
-    aka: ["melasma peel", "depigmentation peel"],
+    aka: ["melasma peel", "depigmentation peel", "pigmentation peel"],
     category: "pigmentation",
     concerns: ["pigmentation"],
     module: "pigment",

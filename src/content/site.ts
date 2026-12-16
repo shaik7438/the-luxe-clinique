@@ -28,9 +28,9 @@ export const site = {
   whatsapp: "918920219690", // assumed same as primary — VERIFY
   email: "luxecliniqueaesthetics@gmail.com",
   directions:
-    "Near Preet Vihar Metro Station (Gate No. 3). Nearby areas include Laxmi Nagar, Nirman Vihar, IP Extension, Karkardooma and Anand Vihar. Please check the route on Google Maps and call ahead about parking.",
-  /** East Delhi neighbourhoods patients commonly visit from (local SEO: page copy, FAQ and schema areaServed). */
-  nearbyAreas: ["Laxmi Nagar", "Nirman Vihar", "IP Extension", "Karkardooma", "Anand Vihar", "Krishna Nagar", "Mayur Vihar"],
+    "Near Preet Vihar Metro Station (Gate No. 3) on the Blue Line: Nirman Vihar and Karkarduma stations are one stop away, Laxmi Nagar and Anand Vihar two, and Kaushambi three. Please check the route on Google Maps and call ahead about parking.",
+  /** Neighbourhoods near the clinic (local SEO: page copy and schema areaServed). Worded as "easy to reach from", not as a claim about where patients come from. */
+  nearbyAreas: ["Laxmi Nagar", "Nirman Vihar", "Krishna Nagar", "Karkardooma", "Anand Vihar", "Vivek Vihar", "IP Extension", "Patparganj", "Shahdara", "Mayur Vihar", "Kaushambi"],
   // Google Business Profile listing (cid) — used for "Open in Maps" links and schema sameAs/hasMap.
   mapsUrl: "https://maps.google.com/?cid=11787507899364514169",
   geo: { lat: 28.6424224, lng: 77.2928648 },
