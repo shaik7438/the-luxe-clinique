@@ -212,7 +212,7 @@ export default function TreatmentDetailLayout({
             <MapPin size={18} className="mt-0.5 shrink-0 text-burgundy" aria-hidden />
             <span>
               {t.name.split(" (")[0]} consultations take place at The LUXE Clinique in Preet Vihar, East Delhi, a short walk from Preet Vihar Metro
-              Station. Patients visit from {site.nearbyAreas.slice(0, -1).join(", ")} and {site.nearbyAreas.at(-1)}.{" "}
+              Station, and easy to reach from {site.nearbyAreas.slice(0, -1).join(", ")} and {site.nearbyAreas.at(-1)}.{" "}
               <Link href="/contact" className="font-medium text-burgundy underline-offset-4 hover:underline">
                 Directions and opening hours
               </Link>

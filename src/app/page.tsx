@@ -22,12 +22,12 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = {
   ...pageMeta({
-    title: "Skin, Hair & Laser Clinic in Preet Vihar, East Delhi",
+    title: "Skin & Aesthetic Clinic in Preet Vihar, East Delhi",
     description:
-      "Skin, hair and laser clinic in Preet Vihar, East Delhi: HydraFacial, peels, skin boosters, fillers and laser hair reduction, planned at a consultation.",
+      "Skin and aesthetic clinic in Preet Vihar, East Delhi: HydraFacial, Botox, fillers, skin boosters, pigmentation and acne scar care, laser hair removal and PRP.",
     path: "/",
   }),
-  title: { absolute: "Skin & Laser Clinic in Preet Vihar, East Delhi | The LUXE Clinique" },
+  title: { absolute: "Skin & Aesthetic Clinic in Preet Vihar, East Delhi | The LUXE Clinique" },
 };
 
 /** Resolve a slot to an image (or null) with its alt text and illustrative flag. */

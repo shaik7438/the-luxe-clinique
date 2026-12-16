@@ -86,7 +86,7 @@ export default function ContactPage() {
               <div className="p-6">
                 <h3 className="font-semibold">Getting here</h3>
                 <p className="mt-2 text-[14.5px] leading-relaxed text-muted">{site.directions}</p>
-                <h3 className="mt-5 font-semibold">Patients visit us from</h3>
+                <h3 className="mt-5 font-semibold">Easy to reach from</h3>
                 <ul className="mt-2 flex flex-wrap gap-1.5">
                   {["Preet Vihar", ...site.nearbyAreas].map((a) => (
                     <li key={a} className="rounded-full border border-line bg-white/70 px-2.5 py-1 text-[12.5px] text-charcoal">{a}</li>

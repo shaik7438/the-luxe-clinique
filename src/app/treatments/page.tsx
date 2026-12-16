@@ -52,7 +52,7 @@ export default function TreatmentsPage() {
           <div className="space-y-4 text-[15.5px] leading-relaxed text-muted lg:col-span-8">
             <p>
               The LUXE Clinique offers {publishedTreatments.length} skin, hair, laser and aesthetic treatments at {site.address.line1},{" "}
-              {site.address.locality}, East Delhi, near Preet Vihar Metro Station. Many patients visit from {site.nearbyAreas.slice(0, -1).join(", ")} and{" "}
+              {site.address.locality}, East Delhi, near Preet Vihar Metro Station. It is easy to reach from {site.nearbyAreas.slice(0, -1).join(", ")} and{" "}
               {site.nearbyAreas[site.nearbyAreas.length - 1]}.
             </p>
             <p>

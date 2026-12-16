@@ -20,8 +20,8 @@ export const generalFaqs = [
     a: "103, New Rajdhani Enclave, Swasthya Vihar, Preet Vihar, East Delhi 110092, near Preet Vihar Metro Station (Gate No. 3). Please check the route before visiting and call ahead about parking.",
   },
   {
-    q: "Which areas do patients visit from?",
-    a: "Patients visit The LUXE Clinique from across East Delhi, including Laxmi Nagar, Nirman Vihar, IP Extension, Karkardooma, Anand Vihar, Krishna Nagar and Mayur Vihar. The clinic is a short walk from Preet Vihar Metro Station on the Blue Line.",
+    q: "Which areas is the clinic easy to reach from?",
+    a: "The LUXE Clinique is a short walk from Preet Vihar Metro Station on the Blue Line, so it is easy to reach from across East Delhi, including Laxmi Nagar, Nirman Vihar, Krishna Nagar, Karkardooma, Anand Vihar, Vivek Vihar, IP Extension, Patparganj, Shahdara and Mayur Vihar, and from Kaushambi across the border. Nirman Vihar and Karkarduma stations are one stop away; Laxmi Nagar and Anand Vihar are two.",
   },
   {
     q: "Can I send medical questions through the enquiry form?",
