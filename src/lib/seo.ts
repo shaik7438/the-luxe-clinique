@@ -92,7 +92,7 @@ export function clinicJsonLd() {
         geo: { "@type": "GeoCoordinates", latitude: site.geo.lat, longitude: site.geo.lng },
         hasMap: site.mapsUrl,
         sameAs: [site.mapsUrl, ...socialLinks.map(([, url]) => url)],
-        areaServed: ["Preet Vihar", ...site.nearbyAreas, "East Delhi", "New Delhi"].map((name) => ({ "@type": "Place", name })),
+        areaServed: ["Preet Vihar", ...site.nearbyAreas, "East Delhi", "New Delhi", "Delhi NCR"].map((name) => ({ "@type": "Place", name })),
         openingHoursSpecification: site.openingHours.map((h) => ({
           "@type": "OpeningHoursSpecification",
           dayOfWeek: h.days.map((d) => `https://schema.org/${d}`),
