@@ -190,6 +190,50 @@ export const articles: Article[] = [
     ],
   },
   {
+    slug: "anti-ageing-treatments-explained",
+    title: "Anti-ageing treatments: how the options differ",
+    description:
+      "What changes as skin ages, and how anti-wrinkle injections, fillers, skin boosters, Profhilo, HIFU and collagen treatments each address a different part of it.",
+    module: "collagen",
+    related: ["anti-wrinkle-injections", "dermal-fillers", "skin-boosters", "profhilo", "hifu", "thread-lift", "mnrf", "picolaser"],
+    updated: "2026-12-17",
+    reviewer: null,
+    sections: [
+      {
+        heading: "What changes as skin ages",
+        list: [
+          "Collagen and elastin decline, so skin becomes thinner, drier and less firm.",
+          "Repeated muscle movement etches lines, such as frown lines and crow's feet.",
+          "Fat pads and bone change shape, so some areas lose volume and contours soften.",
+          "Years of sun exposure add spots, uneven tone and rough texture.",
+        ],
+      },
+      {
+        heading: "Matching the option to the change",
+        list: [
+          "Lines from movement: anti-wrinkle (botulinum toxin) injections relax the muscles that cause them.",
+          "Lost volume or contour: hyaluronic acid fillers restore shape in selected areas.",
+          "Dehydrated, crepey skin: skin boosters and Profhilo improve hydration and quality rather than shape.",
+          "Mild laxity: HIFU or a thread lift may help some people; significant laxity may need a surgical opinion.",
+          "Texture and fine lines: microneedling, MNRF and some laser treatments support collagen renewal over months.",
+          "Spots and uneven tone: peels, laser toning or a picosecond laser, always with daily sun protection.",
+        ],
+      },
+      {
+        heading: "Daily care still does most of the work",
+        paragraphs: [
+          "Broad-spectrum sunscreen every day is the single most effective step against visible ageing. A clinician may also suggest a retinoid or other active skincare suited to your skin, and not smoking makes a lasting difference.",
+        ],
+      },
+      {
+        heading: "Realistic expectations",
+        paragraphs: [
+          "Most non-surgical results are gradual and temporary, and the best plans often combine a few approaches over time. A consultation looks at which change is driving your concern, so treatment is aimed at the right one.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "questions-to-ask-at-a-consultation",
     title: "Questions to ask at an aesthetic consultation",
     description: "A practical checklist to help you make an informed decision about any skin or aesthetic treatment.",

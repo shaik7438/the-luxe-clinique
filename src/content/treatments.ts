@@ -487,6 +487,61 @@ export const treatments: Treatment[] = [
     ],
   }),
 
+  make({
+    slug: "picolaser",
+    name: "Picosecond Laser (Pico Laser)",
+    seoName: "Picolaser Treatment",
+    aka: ["pico laser", "picolaser", "picosecond laser"],
+    category: "laser",
+    concerns: ["pigmentation", "scarring", "dullness"],
+    module: "pigment",
+    prepKind: "laser",
+    summary:
+      "Picosecond lasers deliver extremely short pulses that break up pigment and tattoo ink with less heat than older laser types. With a fractional lens they are also used for some acne scars and uneven texture.",
+    overview: [
+      "A picosecond laser fires pulses lasting trillionths of a second. At that speed, pigment and ink particles are shattered mainly by pressure rather than heat, so the body can clear the fragments over the following weeks.",
+      "The same device can be used in different modes: a flat beam for pigment and tattoos, or a fractional lens that creates tiny zones of change in the skin to support collagen renewal. Which mode suits you is decided after your skin is assessed.",
+    ],
+    intendedFor: [
+      "Selected pigmentation, such as sun spots and some freckles, after diagnosis",
+      "Fading tattoos, including some ink colours",
+      "Some acne scars and uneven texture, using fractional settings",
+      "Dull or uneven tone, as part of a wider plan",
+    ],
+    howItWorks: [
+      "Very short pulses break pigment into fine particles that are cleared gradually by the body.",
+      "In fractional mode, focused energy creates small points of change beneath the surface, which can prompt gradual collagen remodelling.",
+      "Melasma is complex: if a laser is used at all, it is used cautiously alongside skincare and sun protection, and the pigment can return.",
+    ],
+    suitability: [
+      "Settings are chosen for your skin type; darker skin types need cautious settings to reduce the risk of pigment change.",
+      "Treatment is usually postponed on tanned skin, over active infection or broken skin, and while taking some photosensitising medicines.",
+      "Pregnancy, a history of keloids and recent isotretinoin use are discussed before any laser treatment.",
+    ],
+    risks: [
+      "Redness, swelling and pinpoint bleeding or crusting, usually short-lived.",
+      "Temporary darkening or lightening of the skin, especially in darker skin types.",
+      "Rarely, blistering, scarring or textural change.",
+      "Pigment can come back, particularly without daily sun protection.",
+    ],
+    recovery: "Redness and swelling usually settle within a few hours to a few days, depending on the settings used.",
+    sessions: "Usually a course of sessions spaced several weeks apart; the number depends on the concern.",
+    faqs: [
+      {
+        q: "Is a pico laser better than other lasers?",
+        a: "It is one option. Very short pulses can suit some pigment and tattoo ink, but the right device and settings depend on your concern and skin type, which is why assessment comes first.",
+      },
+      {
+        q: "Does picolaser treatment hurt?",
+        a: "Most people describe a snapping or prickling feeling. A numbing cream may be used for some areas, and cooling helps afterwards.",
+      },
+      {
+        q: "How soon will I see a difference?",
+        a: "Some pigment lightens within weeks of a session, while scars and texture change gradually over months. Your clinician will explain what is realistic for you.",
+      },
+    ],
+  }),
+
   /* ═══════ Injectables & contouring ═══════ */
   make({
     slug: "anti-wrinkle-injections",
@@ -902,6 +957,57 @@ export const treatments: Treatment[] = [
     recovery: "Redness for one to three days, similar to microneedling.",
     reviewNote: "Avoid the term 'vampire facial' as a headline — it is a trademarked term in some markets.",
     faqs: [{ q: "Is PRP proven?", a: "Evidence is mixed and still developing. Your clinician should discuss uncertainty and alternatives." }],
+  }),
+
+  make({
+    slug: "bridal-skin-treatments",
+    name: "Bridal Skin Preparation",
+    seoName: "Bridal Skin Treatment",
+    aka: ["bridal skin care", "pre-bridal treatments", "bridal glow facial"],
+    category: "skin",
+    concerns: ["dullness", "pigmentation", "acne", "texture"],
+    module: "skin",
+    prepKind: "skin",
+    summary:
+      "A plan made in the months before a wedding, combining facials, peels and other treatments chosen for your skin, and timed so the skin has settled well before the day.",
+    overview: [
+      "Bridal skin preparation is not one treatment but a schedule. It starts with a consultation about your skin, your concerns and the date, then sets out what to do when.",
+      "Starting early gives time to treat acne or pigmentation, which can take several months, and to let any reaction settle before the wedding.",
+    ],
+    intendedFor: [
+      "Brides, grooms and family members preparing for a wedding",
+      "Dull, dehydrated or uneven skin",
+      "Acne, marks or pigmentation that need time to improve",
+    ],
+    howItWorks: [
+      "A typical timeline (yours may differ): three to six months before, treat acne, pigmentation and texture; one to three months before, peels, HydraFacial or skin boosters as advised; in the final weeks, only gentle, familiar treatments.",
+      "Nothing new or strong is tried in the last two weeks, so there is no risk of redness or a reaction on the day.",
+      "Options come from the clinic's existing treatments, such as HydraFacial, chemical peels, laser toning, skin boosters and laser hair reduction.",
+    ],
+    suitability: [
+      "Plans are adjusted for sensitive skin, active acne, pregnancy and other medical factors.",
+      "Injectable treatments, if considered, are scheduled well ahead of the day because bruising or swelling can occur.",
+    ],
+    risks: [
+      "Each treatment in the plan carries its own risks, which are explained before it is done.",
+      "Peels and lasers can cause redness, flaking or a temporary breakout, which is why timing matters.",
+    ],
+    recovery: "Depends on the treatments chosen; the final weeks are kept to options with little or no downtime.",
+    sessions: "Usually several visits over two to six months before the wedding.",
+    faqs: [
+      {
+        q: "How early should I start bridal skin treatments?",
+        a: "Ideally three to six months before the wedding, especially if acne or pigmentation needs treating. A shorter plan is still possible, using gentler options.",
+      },
+      {
+        q: "Can I have a facial the day before my wedding?",
+        a: "A new or strong treatment is best avoided in the final week. A gentle facial you have had before, a few days ahead, is a safer choice.",
+      },
+      {
+        q: "Is there a fixed bridal package?",
+        a: "Plans are made at a consultation around your skin and your date. Ask the clinic about current options and costs.",
+      },
+    ],
   }),
 
   /* ═══════ Pigmentation ═══════ */
