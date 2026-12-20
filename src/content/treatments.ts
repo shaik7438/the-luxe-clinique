@@ -869,7 +869,17 @@ export const treatments: Treatment[] = [
     suitability: ["Active rosacea flares, open wounds or some active skin infections may need treatment first."],
     risks: ["Temporary redness or sensitivity.", "Breakouts, or irritation from serum ingredients."],
     recovery: "Usually none; mild redness may last a few hours.",
-    faqs: [{ q: "How often can I have one?", a: "Your clinician will suggest an interval based on your skin and goals." }],
+    faqs: [
+      { q: "How often can I have one?", a: "Your clinician will suggest an interval based on your skin and goals." },
+      {
+        q: "How much does a HydraFacial cost?",
+        a: "The price depends on whether you choose the standard or advanced version, any boosters added, and whether it is a single session or part of a course. Call or WhatsApp the clinic for the current price, or ask at your consultation.",
+      },
+      {
+        q: "What is the difference between a HydraFacial and a regular facial?",
+        a: "A HydraFacial uses a device that cleanses, exfoliates, extracts with gentle suction and infuses serums in one sequence, so it is more consistent than a manual facial. Both give short-term freshness rather than lasting change.",
+      },
+    ],
   }),
   make({
     slug: "pumpkin-facial",
