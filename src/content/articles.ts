@@ -234,6 +234,136 @@ export const articles: Article[] = [
     ],
   },
   {
+    slug: "laser-hair-removal-for-indian-skin",
+    title: "Laser hair removal for Indian skin: what to expect",
+    description:
+      "How laser hair removal is adapted for medium to darker skin, how many sessions it usually takes, the risks to know about, and how to prepare.",
+    module: "laser",
+    related: ["laser-hair-reduction"],
+    updated: "2026-12-20",
+    reviewer: null,
+    sections: [
+      {
+        heading: "Why skin type matters",
+        paragraphs: [
+          "Laser hair removal works because pigment in the hair absorbs the laser's energy. Skin pigment absorbs energy too, so in medium to darker skin, common across India, the laser has to reach the hair while sparing the skin around it.",
+          "That is done by choosing the right wavelength, settings and cooling for your skin type. Longer wavelengths, such as diode and Nd:YAG lasers, are generally preferred for darker skin.",
+        ],
+      },
+      {
+        heading: "What a course usually looks like",
+        list: [
+          "A consultation to check your skin type, hair colour, any hormonal factors and the areas to treat.",
+          "Often a patch test before the first full session.",
+          "A course of several sessions, often six to eight, spaced several weeks apart so follicles can be treated in their growth phase.",
+          "Occasional maintenance sessions for some people, especially where hormones drive regrowth.",
+        ],
+      },
+      {
+        heading: "Who tends to get the best results",
+        list: [
+          "Dark, coarse hair usually responds best.",
+          "Fine, light, grey or red hair may respond poorly or not at all.",
+          "Conditions such as PCOS can stimulate new growth, so medical assessment alongside treatment may help.",
+        ],
+      },
+      {
+        heading: "Risks to know about",
+        paragraphs: [
+          "Temporary redness and swelling are common. Less often, darker skin can develop blistering, burns or temporary darkening or lightening, which is why settings are tested and sun is avoided. Rarely, hair growth increases in nearby areas. Your clinician will explain these before you start.",
+        ],
+      },
+      {
+        heading: "How to prepare",
+        list: [
+          "Avoid sun exposure and tanning before and during the course.",
+          "Shave the area as advised, but do not wax, thread or pluck, because the hair root needs to be present.",
+          "Tell the clinic about medicines, recent skin treatments and any history of cold sores or keloids.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "hydrafacial-vs-chemical-peel",
+    title: "HydraFacial or chemical peel: which suits your skin?",
+    description:
+      "How a HydraFacial and a chemical peel differ in what they do, downtime and results, and how to choose between them for dullness, congestion, pigmentation or acne marks.",
+    module: "skin",
+    related: ["hydrafacial", "chemical-peels"],
+    updated: "2026-12-20",
+    reviewer: null,
+    sections: [
+      {
+        heading: "What each one does",
+        list: [
+          "HydraFacial: a device cleanses, gently exfoliates, extracts with suction and infuses serums. It works on the surface and gives short-term freshness and hydration.",
+          "Chemical peel: an acid, such as glycolic, salicylic, lactic or TCA, exfoliates to a chosen depth. Deeper peels can treat pigmentation, acne and texture, with more recovery.",
+        ],
+      },
+      {
+        heading: "Choosing by concern",
+        list: [
+          "Dull, dehydrated skin or a pre-event glow: usually a HydraFacial.",
+          "Congested pores and blackheads: either, and they are often combined.",
+          "Pigmentation, melasma or acne marks: usually a course of peels, alongside sun protection and skincare.",
+          "Active acne: a salicylic peel may help, after the acne itself is assessed.",
+        ],
+      },
+      {
+        heading: "Downtime",
+        paragraphs: [
+          "A HydraFacial usually has no downtime beyond mild redness for a few hours. Light peels may cause flaking for a few days, and deeper peels need longer, with strict sun protection afterwards.",
+        ],
+      },
+      {
+        heading: "Can you combine them?",
+        paragraphs: [
+          "Yes. Many plans use peels to treat a concern over several sessions and a HydraFacial for maintenance or before an event. The order and spacing are planned at your consultation, so the skin is never over-treated.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "skin-rejuvenation-treatments",
+    title: "Skin rejuvenation treatments: matching the treatment to the concern",
+    description:
+      "A guide to skin rejuvenation options, from facials and peels to IPL, laser toning, skin boosters and microneedling, and which concern each one is for.",
+    module: "collagen",
+    related: ["photofacial", "skin-boosters", "chemical-peels", "laser-toning", "collagen-induction-therapy", "mnrf", "hydrafacial"],
+    updated: "2026-12-20",
+    reviewer: null,
+    sections: [
+      {
+        heading: "What skin rejuvenation means",
+        paragraphs: [
+          "Skin rejuvenation is a broad term for treatments that improve the skin's tone, texture, glow or firmness. There is no single best treatment: the right one depends on which of these is bothering you.",
+        ],
+      },
+      {
+        heading: "Matching the treatment to the concern",
+        list: [
+          "Dullness and dehydration: HydraFacial or skin boosters.",
+          "Redness and sun spots: IPL photofacial, after diagnosis.",
+          "Uneven tone and pigmentation: chemical peels or laser toning.",
+          "Fine lines, open pores and acne scars: microneedling (collagen induction therapy) or MNRF.",
+          "Overall skin quality and hydration: skin boosters or Profhilo.",
+        ],
+      },
+      {
+        heading: "Results and timing",
+        paragraphs: [
+          "Facials give a quick, short-lived glow. Treatments that stimulate collagen, such as microneedling, MNRF and skin boosters, change the skin gradually over weeks to months and usually need a course.",
+        ],
+      },
+      {
+        heading: "Keeping the results",
+        paragraphs: [
+          "Daily broad-spectrum sunscreen protects any improvement. A simple routine suited to your skin, with active ingredients only as your clinician advises, does the rest.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "questions-to-ask-at-a-consultation",
     title: "Questions to ask at an aesthetic consultation",
     description: "A practical checklist to help you make an informed decision about any skin or aesthetic treatment.",
