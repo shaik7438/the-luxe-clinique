@@ -17,8 +17,8 @@ const path = `/about/${f.slug}`;
 
 export const metadata = founderPublished
   ? pageMeta({
-      title: `${f.name} — ${f.qualifications}`,
-      description: `${f.name}, ${f.qualifications}, founder of The LUXE Clinique in Preet Vihar, East Delhi. ${f.registration}. Consultation-first skin, hair and laser care.`.slice(0, 160),
+      title: `${f.name}, Aesthetic Physician in Preet Vihar, East Delhi`,
+      description: `${f.name}, aesthetic physician and founder of The LUXE Clinique, Preet Vihar, East Delhi. ${f.qualifications}.`.slice(0, 160),
       path,
       image: "/og/default.jpg",
       imageAlt: `${f.name}, founder of The LUXE Clinique`,
@@ -34,7 +34,7 @@ export default function FounderPage() {
         eyebrow={`Founder · ${site.name}`}
         eyebrowInH1
         title={f.name}
-        intro={`${f.qualifications}. ${f.registration}.`}
+        intro={`${f.role}. ${f.qualifications}.${f.registration ? ` ${f.registration}.` : ""}`}
         crumbs={[{ href: "/about", label: "About" }, { href: path, label: f.name }]}
       />
       <section className="container-luxe pb-16">
@@ -50,7 +50,7 @@ export default function FounderPage() {
               </p>
               <dl className="mt-8 grid gap-4 sm:grid-cols-2">
                 <Item icon={GraduationCap} label="Qualifications" value={f.qualifications!} />
-                <Item icon={BadgeCheck} label="Medical registration" value={f.registration!} />
+                {f.registration && <Item icon={BadgeCheck} label="Medical registration" value={f.registration} />}
                 {f.experience && <Item icon={Stethoscope} label="Experience" value={f.experience} />}
                 {f.memberships.length > 0 && <Item icon={Award} label="Memberships" value={f.memberships.join(" · ")} />}
               </dl>
@@ -67,7 +67,7 @@ export default function FounderPage() {
                 ))}
               </ul>
               <p className="mt-6 text-[14.5px] text-muted">
-                Treatment pages on this site are reviewed by {f.name}; each page shows its review date.{" "}
+                Every treatment at the clinic starts with a consultation with {f.name.replace(/^Dr\.?\s*/, "Dr. ")}.{" "}
                 <Link href="/treatments" className="font-semibold text-burgundy hover:underline">Browse all treatments</Link>
               </p>
             </div>

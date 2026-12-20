@@ -57,7 +57,6 @@ export function physicianJsonLd() {
     ...(f.qualifications ? { hasCredential: f.qualifications.split(/,\s*/).map((name) => ({ "@type": "EducationalOccupationalCredential", name })) } : {}),
     ...(f.registration ? { identifier: f.registration } : {}),
     ...(f.memberships.length ? { memberOf: f.memberships.map((name) => ({ "@type": "Organization", name })) } : {}),
-    medicalSpecialty: "Dermatology",
     worksFor: { "@id": clinicId },
     ...(f.sameAs.length ? { sameAs: f.sameAs } : {}),
   };

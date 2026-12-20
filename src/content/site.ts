@@ -42,7 +42,7 @@ export const site = {
     { days: ["Sunday"], opens: "10:00", closes: "16:00" },
   ],
   /** Days the clinic is closed, shown as "Monday: closed". Add "Monday" once the clinic confirms it. */
-  closedDays: [] as string[],
+  closedDays: ["Monday"] as string[],
   /** Official social profiles. Fill in full URLs; they appear in the footer and in schema sameAs (helps Google connect the brand). */
   social: {
     instagram: null as string | null,
@@ -58,8 +58,9 @@ export const site = {
   founder: {
     name: "Dr. Ritika Dhingra",
     slug: "dr-ritika-dhingra",
-    role: "Founder",
-    qualifications: null as string | null, // e.g. "MBBS, MD (Dermatology)"
+    role: "Founder & Aesthetic Physician",
+    /** As supplied by the clinic (20 Dec 2026). Comma-separated: each becomes a credential in schema. */
+    qualifications: "Fellowship in Medical Cosmetology, Fellowship in Aesthetic Medicine, PGDHM" as string | null,
     registration: null as string | null, // e.g. "Delhi Medical Council Reg. No. 12345"
     experience: null as string | null, // e.g. "12 years in clinical dermatology and aesthetics"
     memberships: [] as string[], // e.g. ["Indian Association of Dermatologists, Venereologists and Leprologists (IADVL)"]
@@ -70,7 +71,8 @@ export const site = {
 };
 
 /** True once the founder's credentials are filled in — unlocks the profile page and reviewer lines. */
-export const founderPublished = Boolean(site.founder.qualifications && site.founder.registration);
+/** The profile page goes live once qualifications are filled in; the registration number is shown when supplied. */
+export const founderPublished = Boolean(site.founder.qualifications);
 
 /** Opening hours line including any confirmed closed days, e.g. "Tue–Sat 10 am – 8 pm · Sun 10 am – 4 pm · Monday: closed". */
 export const hoursText = site.hours ? [site.hours, ...site.closedDays.map((d) => `${d}: closed`)].join(" · ") : null;

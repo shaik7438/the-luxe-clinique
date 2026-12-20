@@ -873,7 +873,7 @@ export const treatments: Treatment[] = [
       { q: "How often can I have one?", a: "Your clinician will suggest an interval based on your skin and goals." },
       {
         q: "How much does a HydraFacial cost?",
-        a: "The price depends on whether you choose the standard or advanced version, any boosters added, and whether it is a single session or part of a course. Call or WhatsApp the clinic for the current price, or ask at your consultation.",
+        a: "The price depends on whether you need the standard or advanced version, any boosters added, and whether it is a single session or part of a course. The doctor discusses the price with you at your consultation, once your skin has been assessed.",
       },
       {
         q: "What is the difference between a HydraFacial and a regular facial?",

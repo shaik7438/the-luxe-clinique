@@ -36,7 +36,7 @@ export default function AboutPage() {
               <h3 className="font-display mt-2 text-[1.9rem] leading-tight text-charcoal">
                 {founderPublished ? <Link href={`/about/${site.founder.slug}`} className="hover:text-burgundy">{site.founder.name}</Link> : site.founder.name}
               </h3>
-              {founderPublished && <p className="mt-1 text-[14.5px] text-charcoal">{site.founder.qualifications} · {site.founder.registration}</p>}
+              {founderPublished && <p className="mt-1 text-[14.5px] text-charcoal">{[site.founder.role, site.founder.qualifications, site.founder.registration].filter(Boolean).join(" · ")}</p>}
               <p className="mt-4 text-[15.5px] leading-relaxed text-muted">
                 The LUXE Clinique was founded by Dr. Ritika Dhingra with a simple belief: good aesthetic care starts with listening. Every consultation is unhurried — your concerns, your skin and your expectations come first, and every option is explained honestly, including its limitations, risks and aftercare.
               </p>
