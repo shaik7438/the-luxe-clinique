@@ -17,7 +17,7 @@ const path = `/about/${f.slug}`;
 
 export const metadata = founderPublished
   ? pageMeta({
-      title: `${f.name}, Aesthetic Physician in Preet Vihar, East Delhi`,
+      title: `${f.name}, Aesthetic Physician, Preet Vihar`,
       description: `${f.name}, aesthetic physician and founder of The LUXE Clinique, Preet Vihar, East Delhi. ${f.qualifications}.`.slice(0, 160),
       path,
       image: "/og/default.jpg",
@@ -57,15 +57,25 @@ export default function FounderPage() {
             </div>
             <div className="mt-8">
               <h2 className="font-display text-[1.6rem] text-charcoal">Areas of care</h2>
-              <ul className="mt-4 flex flex-wrap gap-2">
+              <div className="mt-4 grid gap-6 sm:grid-cols-2">
                 {cats.map((c) => (
-                  <li key={c}>
-                    <Link href={`/treatments?category=${c}`} className="rounded-full border border-line bg-white/70 px-3 py-1.5 text-[13.5px] text-charcoal hover:border-rose">
-                      {categories[c].label}
-                    </Link>
-                  </li>
+                  <div key={c}>
+                    <h3 className="text-[13px] font-semibold uppercase tracking-[0.12em] text-rose-ink">{categories[c].label}</h3>
+                    <p className="mt-1 text-[14px] text-muted">{categories[c].blurb}</p>
+                    <ul className="mt-2 space-y-1">
+                      {publishedTreatments
+                        .filter((t) => t.category === c)
+                        .map((t) => (
+                          <li key={t.slug}>
+                            <Link href={`/treatments/${t.slug}`} className="text-[14.5px] text-charcoal hover:text-burgundy hover:underline">
+                              {t.seoName ?? t.name}
+                            </Link>
+                          </li>
+                        ))}
+                    </ul>
+                  </div>
                 ))}
-              </ul>
+              </div>
               <p className="mt-6 text-[14.5px] text-muted">
                 Every treatment at the clinic starts with a consultation with {f.name.replace(/^Dr\.?\s*/, "Dr. ")}.{" "}
                 <Link href="/treatments" className="font-semibold text-burgundy hover:underline">Browse all treatments</Link>

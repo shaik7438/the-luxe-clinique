@@ -9,7 +9,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
   title: "Clinic Gallery — Preet Vihar, East Delhi",
-  description: "Photographs of The LUXE Clinique and illustrative imagery that sets the tone of our space and treatments.",
+  description: "Photos of The LUXE Clinique in Preet Vihar, East Delhi: reception, consultation and treatment rooms, plus imagery that sets the tone of our care.",
   path: "/gallery",
 });
 
