@@ -45,7 +45,7 @@ export const site = {
   closedDays: ["Monday"] as string[],
   /** Official social profiles. Fill in full URLs; they appear in the footer and in schema sameAs (helps Google connect the brand). */
   social: {
-    instagram: null as string | null,
+    instagram: "https://www.instagram.com/theluxeclinique/" as string | null,
     facebook: null as string | null,
     youtube: null as string | null,
     practo: null as string | null,
