@@ -1,7 +1,7 @@
 import LegalPage from "@/components/legal/LegalPage";
 import { pageMeta } from "@/lib/seo";
 
-export const metadata = pageMeta({ title: "Terms of Use", description: "Terms governing use of The LUXE Clinique website.", path: "/legal/terms" });
+export const metadata = pageMeta({ title: "Terms of Use", description: "Terms for using The LUXE Clinique website: its content is not medical advice, how enquiries and appointments work, and intellectual property.", path: "/legal/terms" });
 
 export default function Terms() {
   return (

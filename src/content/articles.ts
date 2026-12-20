@@ -55,7 +55,7 @@ export const articles: Article[] = [
   {
     slug: "understanding-pigmentation",
     title: "Understanding pigmentation",
-    description: "What pigmentation is, why it differs between people, and why assessment matters before choosing a treatment.",
+    description: "What causes pigmentation and melasma, why it behaves differently in Indian skin, and why assessment matters before choosing peels, lasers or skincare.",
     module: "pigment",
     related: ["chemical-peels", "laser-toning", "cosmelan-peel", "photofacial"],
     updated: "2026-10-16",
@@ -93,7 +93,7 @@ export const articles: Article[] = [
   {
     slug: "what-are-dermal-fillers",
     title: "What are dermal fillers?",
-    description: "A balanced introduction to hyaluronic acid fillers: what they are, how they are used, their limitations and risks.",
+    description: "A balanced guide to hyaluronic acid dermal fillers: what they are, which areas they treat, how long they last, and their limitations and risks.",
     module: "collagen",
     related: ["dermal-fillers", "lip-fillers", "jawline-contouring"],
     updated: "2026-10-16",
@@ -130,7 +130,7 @@ export const articles: Article[] = [
   {
     slug: "sensitive-skin-and-aesthetic-treatments",
     title: "Facial aesthetic treatments and sensitive skin",
-    description: "What 'sensitive skin' can mean, which factors are assessed, and how treatment choices may be adapted.",
+    description: "What sensitive skin can mean, which factors a clinician checks, and how facials, peels, lasers and injectables are adapted to sensitive or reactive skin.",
     module: "skin",
     related: ["hydrafacial", "skin-boosters", "rosacea", "eczema"],
     updated: "2026-10-16",
@@ -162,7 +162,7 @@ export const articles: Article[] = [
   {
     slug: "understanding-chin-and-profile",
     title: "Understanding chin shape and facial profile",
-    description: "What shapes the chin and jawline, and the range of non-surgical and surgical options that may be discussed.",
+    description: "What shapes the chin and jawline, and the non-surgical options, such as fillers and jawline slimming injections, or surgical referral that may be discussed.",
     related: ["jawline-contouring", "dermal-fillers", "jawline-slimming"],
     updated: "2026-10-16",
     reviewer: null,
@@ -287,7 +287,7 @@ export const articles: Article[] = [
     slug: "hydrafacial-vs-chemical-peel",
     title: "HydraFacial or chemical peel: which suits your skin?",
     description:
-      "How a HydraFacial and a chemical peel differ in what they do, downtime and results, and how to choose between them for dullness, congestion, pigmentation or acne marks.",
+      "How a HydraFacial and a chemical peel differ in results and downtime, and which suits dullness, congestion, pigmentation or acne marks.",
     module: "skin",
     related: ["hydrafacial", "chemical-peels"],
     updated: "2026-12-20",
@@ -325,7 +325,7 @@ export const articles: Article[] = [
   },
   {
     slug: "skin-rejuvenation-treatments",
-    title: "Skin rejuvenation treatments: matching the treatment to the concern",
+    title: "Skin rejuvenation treatments: which suits which concern",
     description:
       "A guide to skin rejuvenation options, from facials and peels to IPL, laser toning, skin boosters and microneedling, and which concern each one is for.",
     module: "collagen",
@@ -366,7 +366,7 @@ export const articles: Article[] = [
   {
     slug: "questions-to-ask-at-a-consultation",
     title: "Questions to ask at an aesthetic consultation",
-    description: "A practical checklist to help you make an informed decision about any skin or aesthetic treatment.",
+    description: "A practical checklist of questions to ask before any skin, laser or injectable treatment: about the clinician, the treatment, its risks, cost and aftercare.",
     related: [],
     updated: "2026-10-16",
     reviewer: null,

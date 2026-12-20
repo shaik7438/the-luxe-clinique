@@ -2,7 +2,7 @@ import LegalPage from "@/components/legal/LegalPage";
 import { site } from "@/content/site";
 import { pageMeta } from "@/lib/seo";
 
-export const metadata = pageMeta({ title: "Privacy Notice", description: "How The LUXE Clinique collects, uses and protects personal data submitted through this website.", path: "/legal/privacy" });
+export const metadata = pageMeta({ title: "Privacy Notice", description: "How The LUXE Clinique collects, uses and protects personal data shared through this website, your rights over it, and how cookies are used.", path: "/legal/privacy" });
 
 export default function Privacy() {
   return (

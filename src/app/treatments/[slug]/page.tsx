@@ -34,10 +34,15 @@ export default async function TreatmentPage({ params }: { params: Promise<{ slug
   const t = getTreatment(slug);
   if (!t) notFound();
 
+  // Best matches first (shared concerns, then same category); ties go to the nearest pages in the list,
+  // so related links spread across every treatment instead of piling onto the first few.
+  const idx = publishedTreatments.findIndex((r) => r.slug === t.slug);
   const related = publishedTreatments
-    .filter((r) => r.slug !== t.slug && (r.category === t.category || r.concerns.some((c) => t.concerns.includes(c))))
-    .slice(0, 3)
-    .map(toTopicCard);
+    .map((r, i) => ({ r, i, score: r.concerns.filter((c) => t.concerns.includes(c)).length * 2 + (r.category === t.category ? 1 : 0) }))
+    .filter(({ r, score }) => r.slug !== t.slug && score > 0)
+    .sort((a, b) => b.score - a.score || Math.abs(a.i - idx) - Math.abs(b.i - idx))
+    .slice(0, 4)
+    .map(({ r }) => toTopicCard(r));
 
   const image = treatmentTopicImage(t);
   const reading = articles.filter((a) => a.related.includes(t.slug)).map(({ slug, title, description }) => ({ slug, title, description }));

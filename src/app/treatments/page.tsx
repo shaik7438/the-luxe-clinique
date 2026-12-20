@@ -72,6 +72,31 @@ export default function TreatmentsPage() {
             </ul>
           </div>
         </section>
+        <section aria-labelledby="all-treatments" className="mt-16">
+          <h2 id="all-treatments" className="font-display text-[1.9rem] leading-tight text-charcoal">
+            All treatments at a glance
+          </h2>
+          <div className="mt-6 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+            {(Object.keys(categories) as CategoryId[])
+              .filter((id) => publishedTreatments.some((t) => t.category === id))
+              .map((id) => (
+                <div key={id}>
+                  <h3 className="text-[13px] font-semibold uppercase tracking-[0.12em] text-rose-ink">{categories[id].label}</h3>
+                  <ul className="mt-3 space-y-1.5">
+                    {publishedTreatments
+                      .filter((t) => t.category === id)
+                      .map((t) => (
+                        <li key={t.slug}>
+                          <Link href={`/treatments/${t.slug}`} className="text-[15px] text-charcoal hover:text-burgundy hover:underline">
+                            {t.seoName ?? t.name}
+                          </Link>
+                        </li>
+                      ))}
+                  </ul>
+                </div>
+              ))}
+          </div>
+        </section>
         <ReviewNotice className="mt-12" />
       </section>
       <ConsultationCTA />

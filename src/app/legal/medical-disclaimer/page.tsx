@@ -1,7 +1,7 @@
 import LegalPage from "@/components/legal/LegalPage";
 import { pageMeta } from "@/lib/seo";
 
-export const metadata = pageMeta({ title: "Medical Disclaimer", description: "Important information about the educational nature of content on The LUXE Clinique website.", path: "/legal/medical-disclaimer" });
+export const metadata = pageMeta({ title: "Medical Disclaimer", description: "The information on The LUXE Clinique website is educational, not medical advice. Read why every treatment starts with a personal consultation.", path: "/legal/medical-disclaimer" });
 
 export default function Disclaimer() {
   return (
